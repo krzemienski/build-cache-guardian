@@ -1,0 +1,37 @@
+{
+  "name": "build-cache-guardian",
+  "version": "0.1.0",
+  "description": "Stale build cache detection and cleanup tool for development environments",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "cache-guardian": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node src/cli.ts",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": ["build-cache", "stale-cache", "dev-server", "next.js", "cleanup"],
+  "author": "Nick Krzemienski <nick@krzemienski.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/krzemienski/build-cache-guardian"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^5.3.0",
+    "chokidar": "^3.6.0",
+    "glob": "^10.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.11.0"
+  }
+}
